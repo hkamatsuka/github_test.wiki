@@ -1,9 +1,9 @@
 # Welcome to the github_test wiki!
 ## ペアで GitHub を使ってみよう
 
-* ペアを組む
+* 鎌柄 & 金丸 ペア
 * レポジトリ作成 (bundle)
-* レポジトリのCollaborator登録
+* Collaborator
 * 以下の処理を実行する
 - pull request
 - issue を書く
